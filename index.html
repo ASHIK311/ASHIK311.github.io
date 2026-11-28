@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark';
+    } catch (_) {}
+  </script>
+  <title>Nakib Md Ashik — CSE Student, AI-Augmented Developer &amp; Digital Publisher</title>
+  <meta name="description" content="Personal portfolio of Nakib Md Ashik — B.Sc. in CSE student at Daffodil International University, NASA Space Apps 2026 certified Team Lead, web developer, and digital publisher.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/na-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Michroma&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Interactive 3D Particle Portrait Preloader (Assembles Nakib's photo with mouse repulsion) -->
+  <div id="particle-preloader" class="particle-preloader" role="dialog" aria-modal="true" aria-label="Nakib Md Ashik Interactive Portrait Preloader">
+    <canvas id="preloader-canvas"></canvas>
+    <div class="preloader-hud">
+      <div class="preloader-status">
+        <span class="preloader-dot" aria-hidden="true"></span>
+        <span id="preloader-status-text">INITIALIZING PARTICLES // 0%</span>
+      </div>
+      <button type="button" id="preloader-skip-btn" class="preloader-skip" title="Skip intro (Esc)">
+        <span>Skip Intro</span>
+        <span aria-hidden="true">→</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- AgriSense-Inspired 3-Zone Floating Glass Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html" aria-label="Nakib Md Ashik — Home">
+        <span class="brand-badge-wrap">
+          <img src="assets/images/na-logo.svg" alt="" aria-hidden="true" width="38" height="38">
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-word-primary">NAKIB</span>
+          <span class="brand-word-accent">ASHIK</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <div class="nav-pill-track">
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div id="nav-slide-fill" class="nav-slide-fill" aria-hidden="true"></div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <div class="glass-capsule">
+          <button type="button" id="theme-toggle-btn" class="icon-pill-btn icon-pill-btn--round" title="Toggle light or dark theme">
+            <span class="theme-opt-dark">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+              <span class="visually-hidden">Switch to dark theme</span>
+            </span>
+            <span class="theme-opt-light">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+              <span class="visually-hidden">Switch to light theme</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="glass-capsule hide-mobile">
+          <button type="button" class="icon-pill-btn" data-open-cmd title="Quick navigation (Ctrl+K)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <span class="mono">Ctrl K</span>
+          </button>
+          <a href="cv.html" class="icon-pill-btn" title="Open Curriculum Vitae">
+            <span>CV</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- FIRST SCREEN: Full-Viewport Interactive 3D Particle Portrait + Name & Primary Actions -->
+    <section id="hero-portrait-stage" class="hero-portrait-stage" aria-label="Interactive Particle Portrait of Nakib Md Ashik">
+      <canvas id="hero-portrait-canvas" class="hero-portrait-canvas" aria-label="Interactive 3D particle portrait of Nakib Md Ashik reacting to pointer movement"></canvas>
+      <img
+        src="assets/images/nakib-cutout.png"
+        alt="Studio cutout portrait of Nakib Md Ashik wearing a navy waistcoat and black shirt"
+        class="hero-portrait-fallback"
+        width="840"
+        height="1088"
+        style="grid-area: 1 / 1;"
+      >
+
+      <div class="hero-overlay-content">
+        <div class="hero-overlay-inner">
+          <p class="eyebrow" style="color: #93c5fd;"><span class="eyebrow-dot" aria-hidden="true"></span> Portfolio Overview · Dhaka, Bangladesh</p>
+          <h1 class="hero-overlay-title">
+            Nakib Md <span class="gradient-text">Ashik</span>
+          </h1>
+          <p class="hero-overlay-sub">
+            B.Sc. in CSE at <strong>Daffodil International University</strong> · NASA Space Apps 2026 Certified · AI-Augmented Full-Stack Builder, Adsterra Publisher &amp; Startup Contributor.
+          </p>
+          <div class="btn-row hero-overlay-actions">
+            <a href="projects.html" class="btn btn-primary">Explore All 10 Projects →</a>
+            <a href="cv.html" class="btn btn-secondary">View &amp; Print CV</a>
+            <a href="https://www.linkedin.com/in/nakib-md-ashik-b73982210/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
+            <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-corner-bottom">
+        <div class="hero-chip-bar">
+          <button type="button" id="hero-pause-btn" class="hero-hud-pill">Pause Particles</button>
+          <button type="button" class="hero-hud-pill" data-replay-preloader>Replay Intro</button>
+          <span class="hero-hud-pill" data-dhaka-clock aria-live="off">Dhaka · GMT+6</span>
+        </div>
+        <a href="#intro" class="hero-scroll-cue">
+          <span>Scroll to Explore</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Live Credentials & Milestones Ticker (ABRUBAB System Element + WCAG Pause Control) -->
+    <section class="ticker-band" aria-label="Highlights Ticker">
+      <div class="wrap ticker-wrap">
+        <div class="ticker-viewport">
+          <div class="ticker-track">
+            <span>Nakib Md Ashik</span><span class="ticker-sep">✦</span>
+            <span>Daffodil International University · B.Sc. in CSE</span><span class="ticker-sep">✦</span>
+            <span>NASA Space Apps 2026 Certified Team Lead</span><span class="ticker-sep">✦</span>
+            <span>HSC GPA 4.91</span><span class="ticker-sep">✦</span>
+            <span>Adsterra Digital Publisher</span><span class="ticker-sep">✦</span>
+            <span>BulkProSMS Call &amp; SMS Portal Developer</span><span class="ticker-sep">✦</span>
+            <span>LandGuard · Finova China · Cloud AI · NanoPath-Evid</span><span class="ticker-sep">✦</span>
+            <span>Bangladesh Scouts Alumnus</span><span class="ticker-sep">✦</span>
+            <!-- Duplicate track for seamless loop -->
+            <span>Nakib Md Ashik</span><span class="ticker-sep">✦</span>
+            <span>Daffodil International University · B.Sc. in CSE</span><span class="ticker-sep">✦</span>
+            <span>NASA Space Apps 2026 Certified Team Lead</span><span class="ticker-sep">✦</span>
+            <span>HSC GPA 4.91</span><span class="ticker-sep">✦</span>
+            <span>Adsterra Digital Publisher</span><span class="ticker-sep">✦</span>
+            <span>BulkProSMS Call &amp; SMS Portal Developer</span><span class="ticker-sep">✦</span>
+            <span>LandGuard · Finova China · Cloud AI · NanoPath-Evid</span><span class="ticker-sep">✦</span>
+            <span>Bangladesh Scouts Alumnus</span><span class="ticker-sep">✦</span>
+          </div>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" data-ticker-toggle>Pause Ticker</button>
+      </div>
+    </section>
+
+    <!-- Editorial Introduction & Impact Metrics -->
+    <section id="intro" class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Profile Snapshot · DIU CSE</p>
+            <h2 class="section-title">
+              Engineering, Research &amp; <span class="gradient-text">Digital Ventures</span>
+            </h2>
+            <p class="lead" style="margin-block-start: 0.9rem;">
+              Computer Science &amp; Engineering undergraduate at <strong>Daffodil International University</strong>, AI-augmented full-stack web builder, digital publisher at Adsterra, and early-stage startup contributor. I combine strong technical fundamentals with modern AI engineering workflows to ship production telecom portals, competition-grade AI systems, automation tools, and ongoing medical AI research.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-4" data-reveal>
+          <article class="tilt-card">
+            <p class="stat-value">4.91</p>
+            <p class="stat-label">HSC Result (GPA)</p>
+            <p class="muted" style="font-size: 0.85rem; margin-block-start: 0.45rem;">Strong science foundation leading into B.Sc. in CSE at Daffodil International University.</p>
+          </article>
+          <article class="tilt-card">
+            <p class="stat-value">NASA</p>
+            <p class="stat-label">Space Apps 2026 Certificate</p>
+            <p class="muted" style="font-size: 0.85rem; margin-block-start: 0.45rem;">Team Lead &amp; System Architect for AgriSense Fusion (Field Shift Track, Dhaka).</p>
+          </article>
+          <article class="tilt-card">
+            <p class="stat-value">10+</p>
+            <p class="stat-label">Shipped &amp; Research Builds</p>
+            <p class="muted" style="font-size: 0.85rem; margin-block-start: 0.45rem;">Telecom portals, Land Tech, Finova China, Cloud AI, FB automation, and medical AI research.</p>
+          </article>
+          <article class="tilt-card">
+            <p class="stat-value">Live</p>
+            <p class="stat-label">Work, Startup &amp; Publishing</p>
+            <p class="muted" style="font-size: 0.85rem; margin-block-start: 0.45rem;">Active publisher on Adsterra, telecom web developer (BulkProSMS), and startup builder.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Sheet -->
+    <section class="section">
+      <div class="sheet">
+        <div class="wrap section">
+          <div class="section-head" data-reveal>
+            <div>
+              <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Selected Highlights</p>
+              <h2 class="section-title">Featured Projects &amp; Competitions</h2>
+            </div>
+            <a href="projects.html" class="btn btn-secondary btn-sm">View Complete Catalog →</a>
+          </div>
+
+          <div class="grid-2" data-reveal>
+            <article class="tilt-card project-card">
+              <div>
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+                  <span class="project-num">01 // NASA SPACE APPS 2026</span>
+                  <span class="badge badge--cert">Certificate Earned</span>
+                </div>
+                <h3 class="project-title">AgriSense Fusion — 3D Agricultural Digital Twin</h3>
+                <p class="project-desc">
+                  Led a 6-member squad uniting Copernicus Sentinel-2 spectral ML (84.63% spatial CV), NASA POWER climate reanalysis, FAO-56 Penman-Monteith water balance physics, and simulated ESP32 soil IoT for Bangladesh's High Barind Tract.
+                </p>
+              </div>
+              <div>
+                <ul class="chip-list" style="margin-block-end:0.85rem;">
+                  <li class="chip">React &amp; Three.js</li>
+                  <li class="chip">Sentinel-2 ML</li>
+                  <li class="chip">NASA POWER API</li>
+                  <li class="chip">FAO-56 Physics</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://github.com/ASHIK311/agrisense-fusion" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub Repo ↗</a>
+                  <a href="https://adspro.online/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="tilt-card project-card">
+              <div>
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+                  <span class="project-num">02 // TELECOM WEB PRODUCTION</span>
+                  <span class="badge badge--live">Client Production</span>
+                </div>
+                <h3 class="project-title">BulkProSMS &amp; BulkPro Wholesale Web Portal</h3>
+                <p class="project-desc">
+                  Built production websites and a real-time SMS &amp; Voice call service web portal (plus companion Android build) for a telecom service company using React, Node.js/Express, PostgreSQL, Socket.IO, and Twilio APIs.
+                </p>
+              </div>
+              <div>
+                <ul class="chip-list" style="margin-block-end:0.85rem;">
+                  <li class="chip">Twilio Call/SMS</li>
+                  <li class="chip">Socket.IO Realtime</li>
+                  <li class="chip">Express + PostgreSQL</li>
+                  <li class="chip">JWT Auth</li>
+                </ul>
+                <div class="project-links">
+                  <a href="experience.html#telecom-work" class="btn btn-secondary btn-sm">Work Details →</a>
+                  <a href="projects.html#project-bulkpro" class="btn btn-primary btn-sm">Inspect Build →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="tilt-card project-card">
+              <div>
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+                  <span class="project-num">03 // LAND TECH &amp; FINOVA CHINA</span>
+                  <span class="badge badge--pending">Competition Pending</span>
+                </div>
+                <h3 class="project-title">LandGuard &amp; SME Finance Copilot</h3>
+                <p class="project-desc">
+                  Engineered two full-stack competition systems: <strong>LandGuard</strong> (OCR deed verification, CyberScan, Bangla localization, voice assistant) and <strong>SME Finance Copilot</strong> for the Finova China competition (EN/BN/ZH Voice AI, CRM, DSCR loan underwriting).
+                </p>
+              </div>
+              <div>
+                <ul class="chip-list" style="margin-block-end:0.85rem;">
+                  <li class="chip">OCR &amp; QR Verify</li>
+                  <li class="chip">Multilingual Voice AI</li>
+                  <li class="chip">FastAPI / SQLite WAL</li>
+                  <li class="chip">Dual Portals</li>
+                </ul>
+                <div class="project-links">
+                  <a href="projects.html#project-landguard" class="btn btn-secondary btn-sm">LandGuard →</a>
+                  <a href="projects.html#project-finova" class="btn btn-primary btn-sm">Finova China →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="tilt-card project-card">
+              <div>
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+                  <span class="project-num">04 // MEDICAL AI RESEARCH</span>
+                  <span class="badge badge--pending">Papers Pending</span>
+                </div>
+                <h3 class="project-title">NanoPath-Evid &amp; DINOv2-GAT Skin Cancer CDSS</h3>
+                <p class="project-desc">
+                  Active research pipeline spanning <strong>NanoPath-Evid</strong> (multi-modal NSCLC whole-slide histopathology + RNA-seq + CPTAC proteomics evidential distillation) and my DIU FYDP explainable <strong>DINOv2-GAT Skin Cancer CDSS</strong> with GraphCAM heatmaps.
+                </p>
+              </div>
+              <div>
+                <ul class="chip-list" style="margin-block-end:0.85rem;">
+                  <li class="chip">PyTorch &amp; DINOv2</li>
+                  <li class="chip">Graph Attention (GAT)</li>
+                  <li class="chip">TCGA &amp; CPTAC</li>
+                  <li class="chip">Explainable AI</li>
+                </ul>
+                <div class="project-links">
+                  <a href="projects.html#project-nanopath" class="btn btn-secondary btn-sm">Research Overview →</a>
+                  <a href="cv.html#research" class="btn btn-primary btn-sm">Academic CV →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multi-Page Site Directory Cards -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Explore the Portfolio</p>
+            <h2 class="section-title">Navigate Every Section</h2>
+          </div>
+        </div>
+        <div class="grid-3" data-reveal>
+          <a href="about.html" class="glass-card" style="display:block;">
+            <p class="project-num">PAGE 02 // PROFILE</p>
+            <h3 class="project-title">About, Education &amp; Skills</h3>
+            <p class="project-desc">Academic journey from HSC 4.91 to DIU CSE, technical skills tables, AI-assisted engineering workflow, and Bangladesh Scouts camp experience.</p>
+          </a>
+          <a href="experience.html" class="glass-card" style="display:block;">
+            <p class="project-num">PAGE 04 // CAREER</p>
+            <h3 class="project-title">Work, Startup &amp; Achievements</h3>
+            <p class="project-desc">Adsterra publishing operations, telecom Call &amp; SMS company websites, early-stage startup initiatives, certificates, and competition milestones.</p>
+          </a>
+          <a href="contact.html" class="glass-card" style="display:block;">
+            <p class="project-num">PAGE 06 // CONNECT</p>
+            <h3 class="project-title">Contact &amp; Collaboration</h3>
+            <p class="project-desc">Accessible interactive project inquiry form with post-interaction validation, direct email copy, phone, and live Dhaka availability.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong style="font-family: var(--font-display);">Nakib Md Ashik</strong>
+        <p class="muted" style="font-size: 0.84rem;">B.Sc. in CSE · Daffodil International University · ID: 0242310005101236</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://github.com/ASHIK311" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+        <li><a href="https://www.linkedin.com/in/nakib-md-ashik-b73982210/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Ctrl+K Command Palette Dialog -->
+  <dialog id="cmd-dialog" class="cmd-dialog" aria-label="Quick Site Navigation">
+    <div class="cmd-head">
+      <label for="cmd-search-input" class="visually-hidden">Search pages and actions</label>
+      <input id="cmd-search-input" type="text" placeholder="Jump to page, project, or CV..." autocomplete="off">
+      <button type="button" class="icon-pill-btn" data-close-cmd aria-label="Close command palette">Esc</button>
+    </div>
+    <ul id="cmd-list" class="cmd-list">
+      <li><a href="index.html"><span>Home — Particle Portrait &amp; Overview</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="about.html"><span>About — DIU CSE, HSC 4.91, Skills &amp; Scouts</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="projects.html"><span>Projects — NASA Space Apps, LandGuard, Finova, Cloud &amp; Research</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="experience.html"><span>Experience — Adsterra, BulkProSMS &amp; Startup</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="cv.html"><span>Curriculum Vitae — Two-Column Executive CV</span><span class="cmd-meta">CV</span></a></li>
+      <li><a href="contact.html"><span>Contact — Interactive Inquiry Form</span><span class="cmd-meta">FORM</span></a></li>
+      <li><a href="https://github.com/ASHIK311" target="_blank" rel="noopener noreferrer"><span>GitHub — github.com/ASHIK311</span><span class="cmd-meta">EXT ↗</span></a></li>
+      <li><a href="https://www.linkedin.com/in/nakib-md-ashik-b73982210/" target="_blank" rel="noopener noreferrer"><span>LinkedIn — Nakib Md Ashik</span><span class="cmd-meta">EXT ↗</span></a></li>
+      <li><button type="button" data-replay-preloader data-close-cmd><span>Replay 3D Particle Portrait Preloader</span><span class="cmd-meta">FX</span></button></li>
+    </ul>
+  </dialog>
+
+  <script src="assets/js/portrait-data.js"></script>
+  <script src="assets/js/particles.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

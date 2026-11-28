@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark';
+    } catch (_) {}
+  </script>
+  <title>About — Nakib Md Ashik | DIU CSE, Skills &amp; Scouting</title>
+  <meta name="description" content="About Nakib Md Ashik: B.Sc. in Computer Science and Engineering at Daffodil International University, HSC GPA 4.91, AI-augmented engineering workflow, technical skills, and Bangladesh Scouts experience.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/na-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Michroma&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    #education-table {
+      --label-2: "Institution";
+      --label-3: "Focus &amp; Highlights";
+      --label-4: "Result / Status";
+      --label-5: "Timeline";
+    }
+    #skills-table {
+      --label-2: "Core Technologies &amp; Tools";
+      --label-3: "Proficiency";
+      --label-4: "Applied Projects";
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Shared 3-Zone Floating Glass Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html" aria-label="Nakib Md Ashik — Home">
+        <span class="brand-badge-wrap">
+          <img src="assets/images/na-logo.svg" alt="" aria-hidden="true" width="38" height="38">
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-word-primary">NAKIB</span>
+          <span class="brand-word-accent">ASHIK</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <div class="nav-pill-track">
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div id="nav-slide-fill" class="nav-slide-fill" aria-hidden="true"></div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <div class="glass-capsule">
+          <button type="button" id="theme-toggle-btn" class="icon-pill-btn icon-pill-btn--round" title="Toggle light or dark theme">
+            <span class="theme-opt-dark">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+              <span class="visually-hidden">Switch to dark theme</span>
+            </span>
+            <span class="theme-opt-light">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+              <span class="visually-hidden">Switch to light theme</span>
+            </span>
+          </button>
+        </div>
+        <div class="glass-capsule hide-mobile">
+          <button type="button" class="icon-pill-btn" data-open-cmd title="Quick navigation (Ctrl+K)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <span class="mono">Ctrl K</span>
+          </button>
+          <a href="cv.html" class="icon-pill-btn"><span>CV</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Bio & Portrait Header -->
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="grid-2" style="align-items: center;">
+          <div data-reveal>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> About Me · Profile &amp; Credentials</p>
+            <h1 class="display-title">Builder mindset, <span class="gradient-text">AI-augmented</span> execution.</h1>
+            <p class="lead" style="margin-block: 1.1rem;">
+              I am <strong>Nakib Md Ashik</strong>, a B.Sc. in Computer Science and Engineering student at <strong>Daffodil International University (DIU)</strong> based in Dhaka, Bangladesh. After earning a <strong>4.91 GPA in HSC</strong>, I immersed myself in real-world web engineering, digital publishing, automation tooling, national and international hackathons, and applied deep learning research.
+            </p>
+            <p style="color: var(--text-secondary); margin-block-end: 1.4rem;">
+              My core edge is <strong>AI-assisted software engineering</strong>: I understand system architecture, web standards, API design, database schemas, and debugging deeply enough to direct modern AI coding assistants effectively — turning complex ideas into verified, deployed full-stack applications at startup speed.
+            </p>
+            <div class="btn-row">
+              <a href="cv.html" class="btn btn-primary">View Full CV →</a>
+              <a href="https://www.linkedin.com/in/nakib-md-ashik-b73982210/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
+              <a href="https://daffodilvarsity.edu.bd/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">DIU Website ↗</a>
+            </div>
+          </div>
+
+          <div data-reveal>
+            <figure class="portrait-frame">
+              <img
+                src="assets/images/nakib-portrait-web.jpg"
+                alt="Nakib Md Ashik — Computer Science and Engineering student at Daffodil International University"
+                width="900"
+                height="1200"
+              >
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Academic Record Table -->
+    <section class="section" aria-labelledby="education-heading">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Academic Foundation</p>
+            <h2 id="education-heading" class="section-title">Education &amp; Academic Record</h2>
+          </div>
+          <span class="badge badge--live">Student ID: 0242310005101236</span>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="edu-table-caption" class="table-wrapper" data-reveal>
+          <table id="education-table" class="data-table">
+            <caption id="edu-table-caption">Education, Academic Performance &amp; Co-Curricular Timeline</caption>
+            <thead>
+              <tr>
+                <th scope="col">Degree / Milestone</th>
+                <th scope="col">Institution</th>
+                <th scope="col">Focus &amp; Highlights</th>
+                <th scope="col">Result / Status</th>
+                <th scope="col">Timeline</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">B.Sc. in Computer Science &amp; Engineering</th>
+                <td>Daffodil International University (DIU), Dhaka</td>
+                <td>Web Engineering, Software Architecture, Artificial Intelligence, Deep Learning, FYDP Skin Cancer CDSS</td>
+                <td><span class="badge badge--live">Ongoing · CSE</span></td>
+                <td>2023 – Present</td>
+              </tr>
+              <tr>
+                <th scope="row">Higher Secondary Certificate (HSC)</th>
+                <td>Science Division, Bangladesh</td>
+                <td>Higher Mathematics, Physics, Chemistry, Information &amp; Communication Technology</td>
+                <td><span class="badge badge--cert">GPA 4.91 / 5.00</span></td>
+                <td>Completed</td>
+              </tr>
+              <tr>
+                <th scope="row">Secondary School &amp; Bangladesh Scouts</th>
+                <td>School Scout Troop &amp; Regional Camps</td>
+                <td>Active Scout member across school life; attended multiple outdoor camps, drills, leadership and community service programs</td>
+                <td><span class="badge badge--cert">Multiple Camps</span></td>
+                <td>School Life</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Matrix Table -->
+    <section class="section" aria-labelledby="skills-heading">
+      <div class="sheet">
+        <div class="wrap section">
+          <div class="section-head" data-reveal>
+            <div>
+              <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Technical Matrix</p>
+              <h2 id="skills-heading" class="section-title">Skills &amp; AI-Assisted Development Stack</h2>
+            </div>
+            <p class="muted" style="max-inline-size: 46ch; font-size: 0.9rem;">
+              Structured proficiency across web fundamentals, full-stack integration, AI-accelerated development, automation, and digital publishing.
+            </p>
+          </div>
+
+          <div tabindex="0" role="region" aria-labelledby="skills-table-caption" class="table-wrapper" data-reveal>
+            <table id="skills-table" class="data-table">
+              <caption id="skills-table-caption">Core Technical Competencies &amp; Real Project Usage</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Skill Domain</th>
+                  <th scope="col">Core Technologies &amp; Tools</th>
+                  <th scope="col">Proficiency</th>
+                  <th scope="col">Applied Projects</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Web Engineering (Frontend)</th>
+                  <td>Semantic HTML5, Modern CSS3 (Grid, Flexbox, Container Queries), Vanilla JavaScript, Canvas 2D/3D, React</td>
+                  <td>Strong</td>
+                  <td>Personal Portfolio, AgriSense Fusion, BulkProSMS, LandGuard</td>
+                </tr>
+                <tr>
+                  <th scope="row">AI-Augmented Coding &amp; Architecture</th>
+                  <td>Prompt Engineering, AI-Assisted Full-Stack Workflows, System Design, Code Review, Debugging &amp; Verification</td>
+                  <td>Advanced</td>
+                  <td>All Competition Platforms, Startup Builds, Research Pipelines</td>
+                </tr>
+                <tr>
+                  <th scope="row">Backend, APIs &amp; Realtime</th>
+                  <td>Node.js, Express, FastAPI (Python), REST APIs, Socket.IO, Twilio Call/SMS API, PostgreSQL, SQLite WAL, JWT Auth</td>
+                  <td>Strong</td>
+                  <td>BulkProSMS Portal, SME Finance Copilot, Skin Cancer CDSS</td>
+                </tr>
+                <tr>
+                  <th scope="row">Applied AI &amp; Machine Learning</th>
+                  <td>PyTorch, DINOv2 Vision Transformers, Graph Attention Networks (GAT), Explainable AI (GraphCAM), OCR, Voice AI, RAG</td>
+                  <td>Proficient</td>
+                  <td>NanoPath-Evid, DIU FYDP CDSS, ShasthoSetu AI, Upay AI</td>
+                </tr>
+                <tr>
+                  <th scope="row">Automation &amp; Browser Tooling</th>
+                  <td>Facebook Reel Automation, Chrome Extensions (Manifest V3), API Purchasing Workflows, Proxy/DNS Utilities</td>
+                  <td>Strong</td>
+                  <td>Reel Upload Tool Pro, SK_PRO Extension, Workflow Scripts</td>
+                </tr>
+                <tr>
+                  <th scope="row">Digital Publishing &amp; Marketing</th>
+                  <td>Adsterra Publisher Analytics, Traffic Monetization, Facebook Ad Setups, Funnel Optimization, cPanel &amp; Cloud Hosting</td>
+                  <td>Strong</td>
+                  <td>Adsterra Publishing Operations, adspro.online, ashik.fit</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ordered & Unordered Lists (Part-B HTML Semantic Lists Requirement) -->
+    <section class="section">
+      <div class="wrap">
+        <div class="grid-2" data-reveal>
+          <article class="glass-card">
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Methodology · Ordered List</p>
+            <h2 class="section-title" style="font-size: 1.55rem; margin-block-end: 0.9rem;">My 5-Step AI-Augmented Engineering Workflow</h2>
+            <p class="muted" style="font-size: 0.9rem; margin-block-end: 1rem;">
+              I actively leverage AI tools to accelerate coding while maintaining strict human ownership over architecture, logic, and quality assurance:
+            </p>
+            <ol class="styled-list">
+              <li><strong>Problem &amp; Architecture Framing:</strong> Define user journeys, page sitemap, data schema, and API boundaries before writing code.</li>
+              <li><strong>Structured AI Co-Development:</strong> Guide AI coding tools with precise technical specifications, design tokens, and security constraints.</li>
+              <li><strong>Line-by-Line Verification:</strong> Inspect generated HTML, CSS, JavaScript, and backend logic to eliminate bugs and understand every mechanism.</li>
+              <li><strong>Cross-Browser &amp; Edge Testing:</strong> Validate responsiveness, keyboard accessibility, and real-world edge cases across Chrome and Edge.</li>
+              <li><strong>Production Deployment:</strong> Ship live to custom domains (cPanel, GitHub Pages, Cloud tunnels) with repeatable documentation.</li>
+            </ol>
+          </article>
+
+          <article class="glass-card">
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Extracurricular · Unordered List</p>
+            <h2 class="section-title" style="font-size: 1.55rem; margin-block-end: 0.9rem;">Bangladesh Scouts &amp; Leadership Roots</h2>
+            <p class="muted" style="font-size: 0.9rem; margin-block-end: 1rem;">
+              Long before leading 6-member hackathon squads, my discipline and teamwork were forged through school scouting:
+            </p>
+            <ul class="styled-list">
+              <li><strong>Active School Scout Member:</strong> Participated regularly in school troop training, drills, and community volunteering initiatives.</li>
+              <li><strong>Multi-Camp Attendance:</strong> Attended numerous regional and inter-school scout camps focused on outdoor self-reliance and crisis teamwork.</li>
+              <li><strong>Team Leadership Transfer:</strong> Applied patrol leadership habits directly to coordinating multi-disciplinary CSE teams (NASA Space Apps 2026).</li>
+              <li><strong>Service &amp; Resilience:</strong> Maintained calm execution under tight competition deadlines, live pitch demos, and production launches.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong style="font-family: var(--font-display);">Nakib Md Ashik</strong>
+        <p class="muted" style="font-size: 0.84rem;">B.Sc. in CSE · Daffodil International University · ID: 0242310005101236</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://github.com/ASHIK311" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+        <li><a href="https://www.linkedin.com/in/nakib-md-ashik-b73982210/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <dialog id="cmd-dialog" class="cmd-dialog" aria-label="Quick Site Navigation">
+    <div class="cmd-head">
+      <label for="cmd-search-input" class="visually-hidden">Search pages</label>
+      <input id="cmd-search-input" type="text" placeholder="Jump to page or CV..." autocomplete="off">
+      <button type="button" class="icon-pill-btn" data-close-cmd aria-label="Close command palette">Esc</button>
+    </div>
+    <ul id="cmd-list" class="cmd-list">
+      <li><a href="index.html"><span>Home — Particle Portrait &amp; Overview</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="about.html"><span>About — DIU CSE, HSC 4.91, Skills &amp; Scouts</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="projects.html"><span>Projects — NASA Space Apps, LandGuard, Finova, Cloud &amp; Research</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="experience.html"><span>Experience — Adsterra, BulkProSMS &amp; Startup</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="cv.html"><span>Curriculum Vitae — Two-Column Executive CV</span><span class="cmd-meta">CV</span></a></li>
+      <li><a href="contact.html"><span>Contact — Interactive Inquiry Form</span><span class="cmd-meta">FORM</span></a></li>
+      <li><a href="https://github.com/ASHIK311" target="_blank" rel="noopener noreferrer"><span>GitHub — github.com/ASHIK311</span><span class="cmd-meta">EXT ↗</span></a></li>
+      <li><a href="https://www.linkedin.com/in/nakib-md-ashik-b73982210/" target="_blank" rel="noopener noreferrer"><span>LinkedIn — Nakib Md Ashik</span><span class="cmd-meta">EXT ↗</span></a></li>
+    </ul>
+  </dialog>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,451 @@
+/* ==========================================================================
+   NAKIB MD ASHIK — TWO-COLUMN EXECUTIVE CURRICULUM VITAE
+   Inspired by modern dark-sidebar + bright-main-sheet academic/engineering CV
+   layout, styled in Midnight Obsidian + Royal Cobalt Blue & Platinum Silver.
+   Fits cleanly on A4 when printed or exported to PDF.
+   ========================================================================== */
+
+.cv-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block-end: 1.5rem;
+}
+
+.cv-sheet {
+  max-inline-size: 980px;
+  margin-inline: auto;
+  background: #ffffff;
+  color: #141b2d;
+  color-scheme: light;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(79, 124, 255, 0.25);
+  box-shadow: 0 28px 72px rgba(2, 5, 14, 0.45);
+  display: grid;
+  grid-template-columns: 31% 69%;
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  line-height: 1.44;
+}
+
+/* ==================== LEFT DARK SIDEBAR ==================== */
+.cv-sidebar {
+  background: linear-gradient(180deg, #0b1120 0%, #10182d 55%, #0a101f 100%);
+  color: #e2e8f0;
+  padding: 1.65rem 1.35rem 1.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  border-inline-end: 2px solid rgba(91, 130, 255, 0.35);
+}
+
+.cv-arch-frame {
+  inline-size: 132px;
+  block-size: 162px;
+  margin-inline: auto;
+  border-radius: 70px 70px 14px 14px;
+  overflow: hidden;
+  border: 2.5px solid #5b82ff;
+  background: radial-gradient(circle at 50% 35%, #1d3572 0%, #090e1c 80%);
+  box-shadow: 0 12px 30px rgba(37, 71, 235, 0.32);
+}
+
+.cv-arch-frame img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: 50% 16%;
+  transform: scale(1.12);
+  transform-origin: 50% 18%;
+}
+
+.cv-side-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+}
+
+.cv-side-heading {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #93c5fd;
+  padding-block-end: 0.32rem;
+  border-block-end: 1px solid rgba(147, 197, 253, 0.24);
+  margin-block-end: 0.18rem;
+}
+
+.cv-contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+  margin-block-end: 0.22rem;
+}
+
+.cv-contact-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #7c93bd;
+}
+
+.cv-contact-val {
+  font-size: 0.77rem;
+  color: #f1f5f9;
+  word-break: break-word;
+}
+
+.cv-contact-val a {
+  color: #dbeafe;
+  text-decoration: none;
+}
+
+.cv-contact-val a:hover {
+  color: #93c5fd;
+  text-decoration: underline;
+}
+
+.cv-skill-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.34rem;
+  list-style: none;
+}
+
+.cv-skill-pills li {
+  padding: 0.22rem 0.56rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  background: rgba(59, 130, 246, 0.14);
+  border: 1px solid rgba(147, 197, 253, 0.32);
+  color: #e2e8f0;
+  line-height: 1.25;
+}
+
+.cv-side-list {
+  padding-inline-start: 1rem;
+  font-size: 0.76rem;
+  color: #cbd5e1;
+  display: grid;
+  gap: 0.24rem;
+}
+
+.cv-side-list li::marker {
+  color: #60a5fa;
+}
+
+.cv-ref-box {
+  background: rgba(15, 25, 48, 0.85);
+  border: 1px solid rgba(147, 197, 253, 0.26);
+  border-radius: 10px;
+  padding: 0.65rem 0.75rem;
+  font-size: 0.74rem;
+  color: #cbd5e1;
+  line-height: 1.42;
+}
+
+.cv-ref-box strong {
+  color: #ffffff;
+  font-size: 0.78rem;
+  display: block;
+}
+
+/* ==================== RIGHT CLEAN MAIN COLUMN ==================== */
+.cv-main {
+  background: #ffffff;
+  color: #141b2d;
+  padding: 1.75rem 1.85rem 1.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.05rem;
+}
+
+.cv-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #2547eb;
+}
+
+.cv-name {
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  font-size: clamp(1.75rem, 1.35rem + 1.1vw, 2.2rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #0b1120;
+  line-height: 1.08;
+  margin-block-start: 0.15rem;
+}
+
+.cv-subtitle {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #2547eb;
+  margin-block-start: 0.22rem;
+}
+
+.cv-summary {
+  font-size: 0.82rem;
+  color: #334155;
+  margin-block-start: 0.45rem;
+  line-height: 1.5;
+}
+
+.cv-main-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.52rem;
+}
+
+.cv-main-heading {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #2547eb;
+  padding-block-end: 0.28rem;
+  border-block-end: 1.5px solid #dbeafe;
+  break-after: avoid;
+}
+
+/* Education Cards (Matching reference pill-badge style) */
+.cv-edu-list {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.cv-edu-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.55rem 0.78rem;
+  border-radius: 10px;
+  border: 1px solid #dbeafe;
+  background: #f8faff;
+  break-inside: avoid;
+}
+
+.cv-edu-title {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.cv-edu-sub {
+  font-size: 0.75rem;
+  color: #475569;
+}
+
+.cv-edu-badge {
+  flex-shrink: 0;
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Experience & Research Bullets */
+.cv-main-bullets {
+  padding-inline-start: 1.1rem;
+  font-size: 0.8rem;
+  color: #334155;
+  display: grid;
+  gap: 0.34rem;
+}
+
+.cv-main-bullets li strong {
+  color: #0f172a;
+}
+
+.cv-inline-tag {
+  display: inline-block;
+  padding: 0.05rem 0.38rem;
+  border-radius: 4px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.64rem;
+  font-weight: 700;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  margin-inline-start: 0.25rem;
+}
+
+.cv-inline-tag--warm {
+  background: #fffbeb;
+  color: #b45309;
+  border-color: #fde68a;
+}
+
+/* 2-Column Project Cards Grid (Exact Reference Format) */
+.cv-proj-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.cv-proj-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  padding: 0.52rem 0.68rem;
+  background: #fcfdff;
+  break-inside: avoid;
+}
+
+.cv-proj-card--wide {
+  grid-column: 1 / -1;
+}
+
+.cv-proj-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4rem;
+  margin-block-end: 0.2rem;
+}
+
+.cv-proj-name {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.cv-proj-cat {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.63rem;
+  font-weight: 700;
+  color: #2547eb;
+  text-align: end;
+  flex-shrink: 0;
+}
+
+.cv-proj-desc {
+  font-size: 0.74rem;
+  color: #475569;
+  line-height: 1.38;
+}
+
+/* Language Proficiency Table */
+.cv-lang-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.77rem;
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.cv-lang-table th,
+.cv-lang-table td {
+  padding: 0.36rem 0.6rem;
+  border-block-end: 1px solid #e2e8f0;
+  text-align: start;
+}
+
+.cv-lang-table thead th {
+  background: #eff6ff;
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+.cv-lang-table tbody tr:last-child td,
+.cv-lang-table tbody tr:last-child th {
+  border-block-end: 0;
+}
+
+/* Personal Summary Strip */
+.cv-meta-box {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.25rem 1rem;
+  padding: 0.55rem 0.78rem;
+  border-radius: 10px;
+  border: 1px solid #dbeafe;
+  background: #f8faff;
+  font-size: 0.75rem;
+  color: #334155;
+}
+
+.cv-meta-box strong {
+  color: #0f172a;
+}
+
+@media (max-width: 780px) {
+  .cv-sheet {
+    grid-template-columns: 1fr;
+  }
+  .cv-proj-grid,
+  .cv-meta-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==================== PRINT / A4 EXPORT ==================== */
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #141b2d !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print,
+  .site-header,
+  .site-footer,
+  .target-cursor,
+  .target-cursor-dot,
+  .target-cursor-glow,
+  #scroll-progress,
+  .skip-link,
+  dialog {
+    display: none !important;
+  }
+
+  .page-hero {
+    padding: 0 !important;
+  }
+
+  .wrap {
+    inline-size: 100% !important;
+    margin: 0 !important;
+  }
+
+  .cv-sheet {
+    max-inline-size: none;
+    min-block-size: 297mm;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    grid-template-columns: 30% 70%;
+  }
+
+  .cv-sidebar {
+    padding: 12mm 7mm 10mm;
+    gap: 0.85rem;
+  }
+
+  .cv-main {
+    padding: 12mm 9mm 10mm;
+    gap: 0.82rem;
+  }
+}

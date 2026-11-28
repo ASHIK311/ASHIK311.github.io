@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark';
+    } catch (_) {}
+  </script>
+  <title>Contact — Nakib Md Ashik</title>
+  <meta name="description" content="Contact Nakib Md Ashik for web development, AI projects, research collaboration, startup partnerships, or internship opportunities.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/na-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Michroma&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html" aria-label="Nakib Md Ashik — Home">
+        <span class="brand-badge-wrap">
+          <img src="assets/images/na-logo.svg" alt="" aria-hidden="true" width="38" height="38">
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-word-primary">NAKIB</span>
+          <span class="brand-word-accent">ASHIK</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <div class="nav-pill-track">
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+          <div id="nav-slide-fill" class="nav-slide-fill" aria-hidden="true"></div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <div class="glass-capsule">
+          <button type="button" id="theme-toggle-btn" class="icon-pill-btn icon-pill-btn--round" title="Toggle light or dark theme">
+            <span class="theme-opt-dark">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+              <span class="visually-hidden">Switch to dark theme</span>
+            </span>
+            <span class="theme-opt-light">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+              <span class="visually-hidden">Switch to light theme</span>
+            </span>
+          </button>
+        </div>
+        <div class="glass-capsule hide-mobile">
+          <button type="button" class="icon-pill-btn" data-open-cmd title="Quick navigation (Ctrl+K)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <span class="mono">Ctrl K</span>
+          </button>
+          <a href="cv.html" class="icon-pill-btn"><span>CV</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Direct Communication · Dhaka (GMT+6)</p>
+        <h1 class="display-title">Let's Build Something <span class="gradient-text">Impactful</span></h1>
+        <p class="lead" style="margin-block-start: 0.85rem;">
+          Reach out for web development projects, telecom/API integrations, AI research collaboration, startup partnerships, or software engineering internships.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-block-start: 0;">
+      <div class="wrap">
+        <div class="grid-2" style="align-items: start;">
+          <!-- Interactive Accessible Contact Form (Meets all Part-C requirements) -->
+          <div class="glass-card" data-reveal>
+            <h2 class="section-title" style="font-size: 1.5rem; margin-block-end: 0.45rem;">Send a Message</h2>
+            <p class="muted" style="font-size: 0.88rem; margin-block-end: 1.35rem;">
+              Fields marked with * are required. Validation feedback appears only after you interact with a field or submit.
+            </p>
+
+            <form id="portfolio-contact-form" class="contact-form" action="#" method="post">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="sender-name">Full Name *</label>
+                  <span id="name-hint" class="field-hint">Enter at least 2 characters (e.g., Tanvir Ahmed).</span>
+                  <input
+                    type="text"
+                    id="sender-name"
+                    name="sender_name"
+                    required
+                    minlength="2"
+                    autocomplete="name"
+                    aria-describedby="name-hint"
+                    data-error="name-error"
+                    placeholder="Your full name"
+                  >
+                  <div id="name-error" class="error-msg">
+                    <span role="img" aria-label="Error">✕</span> Please enter your full name (at least 2 characters).
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="sender-email">Email Address *</label>
+                  <span id="email-hint" class="field-hint">Format: name@example.com</span>
+                  <input
+                    type="email"
+                    id="sender-email"
+                    name="sender_email"
+                    required
+                    autocomplete="email"
+                    aria-describedby="email-hint"
+                    data-error="email-error"
+                    placeholder="you@example.com"
+                  >
+                  <div id="email-error" class="error-msg">
+                    <span role="img" aria-label="Error">✕</span> Enter a valid email address in the format you@example.com.
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="sender-subject">Subject / Organization *</label>
+                  <span id="subject-hint" class="field-hint">Brief topic or company/university name.</span>
+                  <input
+                    type="text"
+                    id="sender-subject"
+                    name="subject"
+                    required
+                    minlength="3"
+                    autocomplete="organization"
+                    aria-describedby="subject-hint"
+                    data-error="subject-error"
+                    placeholder="e.g., Web Portal Project / DIU Research"
+                  >
+                  <div id="subject-error" class="error-msg">
+                    <span role="img" aria-label="Error">✕</span> Please provide a subject of at least 3 characters.
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="contact-channel">Preferred Response Channel *</label>
+                  <span id="channel-hint" class="field-hint">Choose how you would like Nakib to reply.</span>
+                  <select
+                    id="contact-channel"
+                    name="contact_channel"
+                    required
+                    aria-describedby="channel-hint"
+                    data-error="channel-error"
+                  >
+                    <option value="" disabled selected>Select preferred channel...</option>
+                    <option value="email">Email (ashiknakib25@gmail.com)</option>
+                    <option value="phone">Phone Call / WhatsApp (+880 1771-449164)</option>
+                    <option value="github">GitHub Collaboration (github.com/ASHIK311)</option>
+                    <option value="linkedin">LinkedIn Message (nakib-md-ashik)</option>
+                    <option value="meeting">Online Meeting (Google Meet / Zoom)</option>
+                  </select>
+                  <div id="channel-error" class="error-msg">
+                    <span role="img" aria-label="Error">✕</span> Please choose a preferred response channel from the list.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Radio Button Group (Part-C requirement) -->
+              <fieldset class="choice-group">
+                <legend class="field-legend">Inquiry Category *</legend>
+                <div class="choice-grid">
+                  <label class="choice-item">
+                    <input type="radio" name="inquiry_type" value="Web Development" required checked>
+                    <span>Web Development</span>
+                  </label>
+                  <label class="choice-item">
+                    <input type="radio" name="inquiry_type" value="AI &amp; Research">
+                    <span>AI &amp; Research</span>
+                  </label>
+                  <label class="choice-item">
+                    <input type="radio" name="inquiry_type" value="Job / Internship">
+                    <span>Job / Internship</span>
+                  </label>
+                  <label class="choice-item">
+                    <input type="radio" name="inquiry_type" value="Startup / General">
+                    <span>Startup / General</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <!-- Checkbox Group (Part-C requirement) -->
+              <fieldset class="choice-group">
+                <legend class="field-legend">Areas of Interest (Optional — select any)</legend>
+                <div class="choice-grid">
+                  <label class="choice-item">
+                    <input type="checkbox" name="topics" value="Full-Stack Web">
+                    <span>Full-Stack Web</span>
+                  </label>
+                  <label class="choice-item">
+                    <input type="checkbox" name="topics" value="Telecom / SMS APIs">
+                    <span>Telecom / SMS APIs</span>
+                  </label>
+                  <label class="choice-item">
+                    <input type="checkbox" name="topics" value="Automation &amp; Extensions">
+                    <span>Automation &amp; Tools</span>
+                  </label>
+                  <label class="choice-item">
+                    <input type="checkbox" name="topics" value="Digital Marketing / Ads">
+                    <span>Digital Marketing</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <!-- Textarea with character count -->
+              <div class="field">
+                <label for="sender-message">Project Details or Message *</label>
+                <span id="message-hint" class="field-hint">
+                  Minimum 15 characters. <span id="char-count" class="mono">0 / 1000</span>
+                </span>
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  required
+                  minlength="15"
+                  maxlength="1000"
+                  aria-describedby="message-hint"
+                  data-error="message-error"
+                  placeholder="Tell me about your project timeline, collaboration idea, or role..."
+                ></textarea>
+                <div id="message-error" class="error-msg">
+                  <span role="img" aria-label="Error">✕</span> Please write a message of at least 15 characters.
+                </div>
+              </div>
+
+              <div class="btn-row">
+                <button type="submit" class="btn btn-primary">Send Message →</button>
+                <button type="reset" class="btn btn-secondary">Clear Form</button>
+              </div>
+
+              <div id="form-status-banner" class="form-status-banner" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+
+          <!-- Direct Contact Directory Card -->
+          <div style="display: grid; gap: 1.25rem;" data-reveal>
+            <article class="tilt-card">
+              <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Direct Channels</p>
+              <h2 class="section-title" style="font-size: 1.45rem; margin-block-end: 1rem;">Connect Directly</h2>
+
+              <div style="display: grid; gap: 0.9rem;">
+                <div>
+                  <p class="mono muted" style="font-size: 0.72rem; text-transform: uppercase;">Primary Email</p>
+                  <div style="display: flex; align-items: center; gap: 0.65rem; flex-wrap: wrap; margin-block-start: 0.25rem;">
+                    <a href="mailto:ashiknakib25@gmail.com" style="font-weight: 700; color: var(--accent-primary);">ashiknakib25@gmail.com</a>
+                    <button type="button" class="btn btn-secondary btn-sm" data-copy-email="ashiknakib25@gmail.com">Copy Email</button>
+                  </div>
+                </div>
+
+                <div>
+                  <p class="mono muted" style="font-size: 0.72rem; text-transform: uppercase;">Phone / WhatsApp</p>
+                  <p style="font-weight: 700; margin-block-start: 0.2rem;">
+                    <a href="tel:+8801771449164">+880 1771-449164</a>
+                  </p>
+                </div>
+
+                <div>
+                  <p class="mono muted" style="font-size: 0.72rem; text-transform: uppercase;">Location &amp; Local Time</p>
+                  <p style="font-weight: 600; margin-block-start: 0.2rem;">Dhaka, Bangladesh</p>
+                  <p class="mono" style="font-size: 0.82rem; color: var(--accent-secondary);" data-dhaka-clock>Dhaka · GMT+6</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass-card">
+              <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Verified External Profiles</p>
+              <ul class="styled-list">
+                <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/nakib-md-ashik-b73982210/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); text-decoration: underline;">linkedin.com/in/nakib-md-ashik-b73982210 ↗</a></li>
+                <li><strong>GitHub:</strong> <a href="https://github.com/ASHIK311" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); text-decoration: underline;">github.com/ASHIK311 ↗</a></li>
+                <li><strong>NASA Project Live Demo:</strong> <a href="https://adspro.online/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); text-decoration: underline;">adspro.online ↗</a></li>
+                <li><strong>University:</strong> <a href="https://daffodilvarsity.edu.bd/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); text-decoration: underline;">Daffodil International University ↗</a></li>
+                <li><strong>Ad Network:</strong> <a href="https://adsterra.com/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); text-decoration: underline;">Adsterra Publishers ↗</a></li>
+              </ul>
+              <div class="btn-row" style="margin-block-start: 1.15rem;">
+                <a href="cv.html" class="btn btn-primary btn-sm">View &amp; Print CV →</a>
+                <a href="projects.html" class="btn btn-secondary btn-sm">Explore All 10 Projects →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong style="font-family: var(--font-display);">Nakib Md Ashik</strong>
+        <p class="muted" style="font-size: 0.84rem;">B.Sc. in CSE · Daffodil International University · ID: 0242310005101236</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://github.com/ASHIK311" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+        <li><a href="https://www.linkedin.com/in/nakib-md-ashik-b73982210/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <dialog id="cmd-dialog" class="cmd-dialog" aria-label="Quick Site Navigation">
+    <div class="cmd-head">
+      <label for="cmd-search-input" class="visually-hidden">Search pages</label>
+      <input id="cmd-search-input" type="text" placeholder="Jump to page or CV..." autocomplete="off">
+      <button type="button" class="icon-pill-btn" data-close-cmd aria-label="Close command palette">Esc</button>
+    </div>
+    <ul id="cmd-list" class="cmd-list">
+      <li><a href="index.html"><span>Home — Particle Portrait &amp; Overview</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="about.html"><span>About — DIU CSE, HSC 4.91, Skills &amp; Scouts</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="projects.html"><span>Projects — 10 Verified Systems</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="experience.html"><span>Experience — Adsterra, BulkProSMS &amp; Startup</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="cv.html"><span>Curriculum Vitae — Two-Column Executive CV</span><span class="cmd-meta">CV</span></a></li>
+      <li><a href="contact.html"><span>Contact — Interactive Inquiry Form</span><span class="cmd-meta">FORM</span></a></li>
+      <li><a href="https://github.com/ASHIK311" target="_blank" rel="noopener noreferrer"><span>GitHub — github.com/ASHIK311</span><span class="cmd-meta">EXT ↗</span></a></li>
+      <li><a href="https://www.linkedin.com/in/nakib-md-ashik-b73982210/" target="_blank" rel="noopener noreferrer"><span>LinkedIn — Nakib Md Ashik</span><span class="cmd-meta">EXT ↗</span></a></li>
+    </ul>
+  </dialog>
+
+  <script src="assets/js/contact.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

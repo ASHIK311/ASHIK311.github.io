@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark';
+    } catch (_) {}
+  </script>
+  <title>Experience &amp; Achievements — Nakib Md Ashik</title>
+  <meta name="description" content="Work experience, early-stage startup work, Adsterra digital publishing, telecom SMS/call web development, competition certificates, and Bangladesh Scouts history of Nakib Md Ashik.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/na-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Michroma&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    #achievements-table {
+      --label-2: "Event / Program";
+      --label-3: "Deliverable / Contribution";
+      --label-4: "Outcome / Status";
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html" aria-label="Nakib Md Ashik — Home">
+        <span class="brand-badge-wrap">
+          <img src="assets/images/na-logo.svg" alt="" aria-hidden="true" width="38" height="38">
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-word-primary">NAKIB</span>
+          <span class="brand-word-accent">ASHIK</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <div class="nav-pill-track">
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="experience.html" aria-current="page">Experience</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div id="nav-slide-fill" class="nav-slide-fill" aria-hidden="true"></div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <div class="glass-capsule">
+          <button type="button" id="theme-toggle-btn" class="icon-pill-btn icon-pill-btn--round" title="Toggle light or dark theme">
+            <span class="theme-opt-dark">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+              <span class="visually-hidden">Switch to dark theme</span>
+            </span>
+            <span class="theme-opt-light">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+              <span class="visually-hidden">Switch to light theme</span>
+            </span>
+          </button>
+        </div>
+        <div class="glass-capsule hide-mobile">
+          <button type="button" class="icon-pill-btn" data-open-cmd title="Quick navigation (Ctrl+K)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <span class="mono">Ctrl K</span>
+          </button>
+          <a href="cv.html" class="icon-pill-btn"><span>CV</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Career, Startup &amp; Milestones</p>
+        <h1 class="display-title">Work Experience &amp; <span class="gradient-text">Achievements</span></h1>
+        <p class="lead" style="margin-block-start: 0.9rem;">
+          Balancing CSE academics at Daffodil International University with active digital publishing on Adsterra, building production websites for a phone call &amp; SMS company, launching an early-stage startup, and competing in international tech challenges.
+        </p>
+      </div>
+    </section>
+
+    <!-- Active Work & Startup Experience -->
+    <section class="section" aria-labelledby="work-heading">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Professional Experience</p>
+            <h2 id="work-heading" class="section-title">Current Roles &amp; Ventures</h2>
+          </div>
+        </div>
+
+        <div class="grid-2" data-reveal>
+          <article id="adsterra-work" class="tilt-card project-card">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-num">CURRENT ROLE // DIGITAL PUBLISHING</span>
+                <span class="badge badge--live">Active</span>
+              </div>
+              <h2 class="project-title">Digital Publisher &amp; Traffic Monetization</h2>
+              <p class="muted mono" style="font-size: 0.78rem; margin-block-end: 0.65rem;">Adsterra Publisher Network · Remote</p>
+              <ul class="styled-list">
+                <li>Manage live web publishing properties and monitor real-time CPM, impressions, and revenue statistics on Adsterra.</li>
+                <li>Drive and optimize social traffic campaigns using Facebook ad setups, Reel automation pipelines, and landing-page conversion tuning.</li>
+                <li>Continuously analyze placement performance and user retention metrics to grow net publisher yield.</li>
+              </ul>
+            </div>
+            <div class="project-links">
+              <a href="https://adsterra.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Adsterra Platform ↗</a>
+            </div>
+          </article>
+
+          <article id="telecom-work" class="tilt-card project-card">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-num">CLIENT WORK // TELECOM WEB DEV</span>
+                <span class="badge badge--live">Ongoing</span>
+              </div>
+              <h2 class="project-title">Web Developer — Call &amp; SMS Service Company</h2>
+              <p class="muted mono" style="font-size: 0.78rem; margin-block-end: 0.65rem;">BulkProSMS &amp; BulkPro Wholesale</p>
+              <ul class="styled-list">
+                <li>Designed and built the company's public-facing websites (BulkPro Wholesale) and real-time client SMS/Voice web portal (BulkProSMS).</li>
+                <li>Integrated Twilio Call &amp; SMS APIs, Socket.IO real-time messaging sockets, JWT authentication, and PostgreSQL data persistence.</li>
+                <li>Implemented compliance pages (Privacy, Terms, Refund), multi-number selection, live dial pad, and audio alerts.</li>
+              </ul>
+            </div>
+            <div class="project-links">
+              <a href="projects.html#project-bulkpro" class="btn btn-primary btn-sm">Inspect Telecom Build →</a>
+            </div>
+          </article>
+
+          <article id="startup-work" class="tilt-card project-card">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-num">VENTURE // LAUNCHED RECENTLY</span>
+                <span class="badge badge--cert">Co-Builder</span>
+              </div>
+              <h2 class="project-title">Early-Stage Tech &amp; Web Startup</h2>
+              <p class="muted mono" style="font-size: 0.78rem; margin-block-end: 0.65rem;">Started Few Months Ago · Dhaka</p>
+              <ul class="styled-list">
+                <li>Co-building an early-stage technology venture focused on rapid web product delivery, telecom/digital services, and AI-powered business tools.</li>
+                <li>Leading technical prototyping, UI/UX engineering, and deployment automation across client and internal products.</li>
+                <li>Bridging full-stack engineering with digital marketing funnels to validate early traction.</li>
+              </ul>
+            </div>
+            <div class="project-links">
+              <a href="contact.html" class="btn btn-secondary btn-sm">Collaborate With Us →</a>
+            </div>
+          </article>
+
+          <article class="tilt-card project-card">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-num">FREELANCE // MARKETING &amp; AUTOMATION</span>
+                <span class="badge badge--live">Ongoing</span>
+              </div>
+              <h2 class="project-title">Freelance Digital Marketer &amp; Automation Builder</h2>
+              <p class="muted mono" style="font-size: 0.78rem; margin-block-end: 0.65rem;">Independent · Bangladesh &amp; Global</p>
+              <ul class="styled-list">
+                <li>Set up and optimize Facebook advertising campaigns, audience targeting, and content distribution workflows.</li>
+                <li>Build custom productivity automation scripts, browser extensions, and automated API purchasing workflows.</li>
+                <li>Deliver clean, responsive websites and dashboards tailored to small business clients.</li>
+              </ul>
+            </div>
+            <div class="project-links">
+              <a href="projects.html#project-automation" class="btn btn-secondary btn-sm">See Automation Tools →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Competitions, Certificates & Pending Research Table -->
+    <section id="competitions" class="section" aria-labelledby="ach-heading">
+      <div class="sheet">
+        <div class="wrap section">
+          <div class="section-head" data-reveal>
+            <div>
+              <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Recognition &amp; Pipeline</p>
+              <h2 id="ach-heading" class="section-title">Competitions, Certificates &amp; Research</h2>
+            </div>
+          </div>
+
+          <div tabindex="0" role="region" aria-labelledby="achievements-table-caption" class="table-wrapper" data-reveal>
+            <table id="achievements-table" class="data-table">
+              <caption id="achievements-table-caption">Verified Certificates, Pending Competition Entries &amp; Research Submissions</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Initiative</th>
+                  <th scope="col">Event / Program</th>
+                  <th scope="col">Deliverable / Contribution</th>
+                  <th scope="col">Outcome / Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">AgriSense Fusion</th>
+                  <td>NASA Space Apps Challenge 2026 (Dhaka)</td>
+                  <td>Team Lead &amp; Architect — 3D Sentinel-2 + NASA POWER + FAO-56 Digital Twin</td>
+                  <td><span class="badge badge--cert">Certificate Earned</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">LandGuard</th>
+                  <td>Land Tech Innovation Competition</td>
+                  <td>AI Land Verification, OCR Extraction, Bangla Voice Control &amp; QR Audit Platform</td>
+                  <td><span class="badge badge--pending">Result Pending</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">SME Finance Copilot</th>
+                  <td>Finova China International Competition</td>
+                  <td>Multilingual (EN/BN/ZH) Voice AI, CRM/Inventory &amp; DSCR Loan Underwriting</td>
+                  <td><span class="badge badge--pending">Result Pending</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">ShasthoSetu AI</th>
+                  <td>Cloud &amp; International AI Builders Congress</td>
+                  <td>Cloud-Native Healthcare Assistant with DermoPed Triage &amp; Offline RAG</td>
+                  <td><span class="badge badge--pending">Result Pending</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">NanoPath-Evid &amp; Medical AI Papers</th>
+                  <td>Peer-Reviewed Research Pipeline</td>
+                  <td>Multi-Modal Histopathology Evidential Distillation &amp; Explainable Skin Cancer CDSS</td>
+                  <td><span class="badge badge--pending">Under Review / Pending</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Bangladesh Scouts</th>
+                  <td>School Life Scout Troop &amp; Camps</td>
+                  <td>Completed multiple scout camps, field leadership training, and community service</td>
+                  <td><span class="badge badge--cert">Multi-Camp Alumnus</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong style="font-family: var(--font-display);">Nakib Md Ashik</strong>
+        <p class="muted" style="font-size: 0.84rem;">B.Sc. in CSE · Daffodil International University · ID: 0242310005101236</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://github.com/ASHIK311" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+        <li><a href="https://www.linkedin.com/in/nakib-md-ashik-b73982210/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <dialog id="cmd-dialog" class="cmd-dialog" aria-label="Quick Site Navigation">
+    <div class="cmd-head">
+      <label for="cmd-search-input" class="visually-hidden">Search pages</label>
+      <input id="cmd-search-input" type="text" placeholder="Jump to page or CV..." autocomplete="off">
+      <button type="button" class="icon-pill-btn" data-close-cmd aria-label="Close command palette">Esc</button>
+    </div>
+    <ul id="cmd-list" class="cmd-list">
+      <li><a href="index.html"><span>Home — Particle Portrait &amp; Overview</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="about.html"><span>About — DIU CSE, HSC 4.91, Skills &amp; Scouts</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="projects.html"><span>Projects — 10 Verified Systems</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="experience.html"><span>Experience — Adsterra, BulkProSMS &amp; Startup</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="cv.html"><span>Curriculum Vitae — Two-Column Executive CV</span><span class="cmd-meta">CV</span></a></li>
+      <li><a href="contact.html"><span>Contact — Interactive Inquiry Form</span><span class="cmd-meta">FORM</span></a></li>
+      <li><a href="https://github.com/ASHIK311" target="_blank" rel="noopener noreferrer"><span>GitHub — github.com/ASHIK311</span><span class="cmd-meta">EXT ↗</span></a></li>
+      <li><a href="https://www.linkedin.com/in/nakib-md-ashik-b73982210/" target="_blank" rel="noopener noreferrer"><span>LinkedIn — Nakib Md Ashik</span><span class="cmd-meta">EXT ↗</span></a></li>
+    </ul>
+  </dialog>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

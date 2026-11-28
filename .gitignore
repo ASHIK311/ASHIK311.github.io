@@ -1,0 +1,13 @@
+# Course assignment drafts, slides, and working screenshots (kept locally)
+deliverables/
+
+# Unused legacy / high-res raw intermediate assets
+assets/Nakib_Md_Ashik_CV.pdf
+assets/images/nakib-portrait.jpg
+assets/images/nakib-avatar.png
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark';
+    } catch (_) {}
+  </script>
+  <title>Projects &amp; Research — Nakib Md Ashik</title>
+  <meta name="description" content="Complete project portfolio of Nakib Md Ashik: NASA Space Apps 2026 AgriSense Fusion, LandGuard, Finova China SME Finance Copilot, ShasthoSetu AI, NanoPath-Evid research, BulkProSMS, and Facebook automation tools.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/na-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Michroma&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    #projects-matrix {
+      --label-2: "Category";
+      --label-3: "Core Stack";
+      --label-4: "Role";
+      --label-5: "Status";
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html" aria-label="Nakib Md Ashik — Home">
+        <span class="brand-badge-wrap">
+          <img src="assets/images/na-logo.svg" alt="" aria-hidden="true" width="38" height="38">
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-word-primary">NAKIB</span>
+          <span class="brand-word-accent">ASHIK</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <div class="nav-pill-track">
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div id="nav-slide-fill" class="nav-slide-fill" aria-hidden="true"></div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <div class="glass-capsule">
+          <button type="button" id="theme-toggle-btn" class="icon-pill-btn icon-pill-btn--round" title="Toggle light or dark theme">
+            <span class="theme-opt-dark">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+              <span class="visually-hidden">Switch to dark theme</span>
+            </span>
+            <span class="theme-opt-light">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+              <span class="visually-hidden">Switch to light theme</span>
+            </span>
+          </button>
+        </div>
+        <div class="glass-capsule hide-mobile">
+          <button type="button" class="icon-pill-btn" data-open-cmd title="Quick navigation (Ctrl+K)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <span class="mono">Ctrl K</span>
+          </button>
+          <a href="cv.html" class="icon-pill-btn"><span>CV</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Engineering Catalog · 10 Verified Systems</p>
+        <h1 class="display-title">Projects, Competitions &amp; <span class="gradient-text">Research</span></h1>
+        <p class="lead" style="margin-block-start: 0.9rem;">
+          From NASA Space Apps Challenge (Certificate Earned) to Land Tech, Finova China, Cloud AI, live telecom web portals, Facebook automation tools, and pending deep learning research papers.
+        </p>
+
+        <!-- Interactive JS Filter Controls -->
+        <div class="filter-bar" role="group" aria-label="Filter projects by category" style="margin-block-start: 1.75rem;">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All Projects (10)</button>
+          <button type="button" class="filter-btn" data-filter="competition" aria-pressed="false">Competitions &amp; AI (5)</button>
+          <button type="button" class="filter-btn" data-filter="research" aria-pressed="false">Research &amp; FYDP (2)</button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web &amp; Telecom (2)</button>
+          <button type="button" class="filter-btn" data-filter="automation" aria-pressed="false">Automation &amp; Tools (1)</button>
+        </div>
+        <p id="filter-status" class="mono muted" style="font-size: 0.78rem; margin-block-end: 1.25rem;" aria-live="polite">Showing all 10 projects.</p>
+
+        <div id="projects-grid" class="grid-2">
+          <!-- 01 -->
+          <article id="project-agrisense" class="tilt-card project-card" data-category="competition">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-num">01 // NASA SPACE APPS 2026</span>
+                <span class="badge badge--cert">Certificate Earned</span>
+              </div>
+              <h2 class="project-title">AgriSense Fusion — Barind 3D Digital Twin</h2>
+              <p class="project-desc">
+                Led a 6-member engineering squad for NASA Space Apps Challenge 2026 (Field Shift Track, Dhaka). Fused Copernicus Sentinel-2 spectral ML (84.63% spatial CV, 85.77% Block C holdout), NASA POWER climate reanalysis, deterministic FAO-56 Penman-Monteith water balance (&lt;1e-6 parity), 60 verified DOIs, and a 3D stratigraphic twin.
+              </p>
+            </div>
+            <div>
+              <ul class="chip-list" style="margin-block-end:0.85rem;">
+                <li class="chip">React + Three.js</li>
+                <li class="chip">NASA POWER</li>
+                <li class="chip">Sentinel-2 ML</li>
+                <li class="chip">Node / Express</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/ASHIK311/agrisense-fusion" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub ↗</a>
+                <a href="https://adspro.online/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article id="project-landguard" class="tilt-card project-card" data-category="competition">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-num">02 // LAND TECH PROJECT</span>
+                <span class="badge badge--pending">Result Pending</span>
+              </div>
+              <h2 class="project-title">LandGuard — AI Land Verification &amp; CyberScan</h2>
+              <p class="project-desc">
+                Digital land governance platform engineered for Bangladesh land records. Features automated OCR deed ingestion, mutation field extraction, duplicate/risk detection, Bangla + English localization, QR-verified PDF audit reports, and hands-free site-wide "Hello Daffodil" voice control.
+              </p>
+            </div>
+            <div>
+              <ul class="chip-list" style="margin-block-end:0.85rem;">
+                <li class="chip">Python / FastAPI</li>
+                <li class="chip">OCR Extraction</li>
+                <li class="chip">Bangla Voice AI</li>
+                <li class="chip">QR Audit Reports</li>
+              </ul>
+              <div class="project-links">
+                <a href="experience.html#competitions" class="btn btn-secondary btn-sm">Competition Log →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article id="project-finova" class="tilt-card project-card" data-category="competition">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-num">03 // FINOVA CHINA COMPETITION</span>
+                <span class="badge badge--pending">Result Pending</span>
+              </div>
+              <h2 class="project-title">SME Finance Copilot — Multilingual Fintech AI</h2>
+              <p class="project-desc">
+                Local-first SME financial intelligence platform built for the Finova China international competition. Includes deterministic loss recovery diagnostics, institutional DSCR loan underwriting (1.25x benchmark + PDF packets), CRM &amp; inventory ledgers, decoupled Admin/Business portals, and English/Bengali/Chinese Voice AI HUD.
+              </p>
+            </div>
+            <div>
+              <ul class="chip-list" style="margin-block-end:0.85rem;">
+                <li class="chip">EN / BN / ZH Voice AI</li>
+                <li class="chip">DSCR Underwriting</li>
+                <li class="chip">SQLite WAL</li>
+                <li class="chip">Dual Portals</li>
+              </ul>
+              <div class="project-links">
+                <a href="experience.html#competitions" class="btn btn-secondary btn-sm">Competition Log →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 -->
+          <article id="project-cloud" class="tilt-card project-card" data-category="competition">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-num">04 // CLOUD &amp; AI BUILDERS PROJECT</span>
+                <span class="badge badge--pending">Result Pending</span>
+              </div>
+              <h2 class="project-title">ShasthoSetu AI — Cloud Healthcare Assistant</h2>
+              <p class="project-desc">
+                Cloud-ready medical AI platform built for the International AI Builders Congress (CloudCamp BD track). Integrates DermoPed clinical triage, voice interaction, offline-resilient RAG retrieval, MCP tool architecture, and automated patient-friendly PDF summaries.
+              </p>
+            </div>
+            <div>
+              <ul class="chip-list" style="margin-block-end:0.85rem;">
+                <li class="chip">Cloud Architecture</li>
+                <li class="chip">Voice &amp; Offline RAG</li>
+                <li class="chip">MCP Integration</li>
+                <li class="chip">PDF Reporting</li>
+              </ul>
+              <div class="project-links">
+                <a href="experience.html#competitions" class="btn btn-secondary btn-sm">Competition Log →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 -->
+          <article id="project-nanopath" class="tilt-card project-card" data-category="research">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-num">05 // RESEARCH PAPER</span>
+                <span class="badge badge--pending">Paper Pending</span>
+              </div>
+              <h2 class="project-title">NanoPath-Evid — Multi-Modal Pathology AI</h2>
+              <p class="project-desc">
+                Active medical AI research study developing cross-modal distillation and evidential uncertainty quantification for NSCLC whole-slide histopathology (WSI) fused with RNA-seq pathways across TCGA-NSCLC (N=933) and zero-refit external CPTAC-NSCLC (N=304) plus orthogonal MS-proteomics validation.
+              </p>
+            </div>
+            <div>
+              <ul class="chip-list" style="margin-block-end:0.85rem;">
+                <li class="chip">PyTorch / UNI WSI</li>
+                <li class="chip">Evidential DL</li>
+                <li class="chip">TCGA + CPTAC</li>
+                <li class="chip">Proteomics XAI</li>
+              </ul>
+              <div class="project-links">
+                <a href="cv.html#research" class="btn btn-secondary btn-sm">View in CV →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06 -->
+          <article id="project-fydp" class="tilt-card project-card" data-category="research">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-num">06 // DIU FINAL YEAR DESIGN PROJECT</span>
+                <span class="badge badge--live">Deployed Live</span>
+              </div>
+              <h2 class="project-title">Explainable DINOv2-GAT Skin Cancer CDSS</h2>
+              <p class="project-desc">
+                Multi-modal clinical decision support web application trained on HAM10000 (10,015 dermoscopic scans). Combines DINOv2 Vision Transformer features, Graph Attention Networks, demographic fusion, GraphCAM saliency heatmaps, an Out-of-Distribution (OOD) safety gate, CBIR case matching, and ReportLab PDF reports deployed to cPanel (ashik.fit).
+              </p>
+            </div>
+            <div>
+              <ul class="chip-list" style="margin-block-end:0.85rem;">
+                <li class="chip">DINOv2 + GAT</li>
+                <li class="chip">GraphCAM XAI</li>
+                <li class="chip">FastAPI / cPanel</li>
+                <li class="chip">OOD Safety Gate</li>
+              </ul>
+              <div class="project-links">
+                <a href="cv.html#research" class="btn btn-secondary btn-sm">Academic Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 07 -->
+          <article id="project-bulkpro" class="tilt-card project-card" data-category="web">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-num">07 // CLIENT PRODUCTION WEBSITE</span>
+                <span class="badge badge--live">Production</span>
+              </div>
+              <h2 class="project-title">BulkProSMS &amp; BulkPro Wholesale Web Portal</h2>
+              <p class="project-desc">
+                Full-stack telecom websites and real-time Call &amp; SMS messaging portal developed for a small telecom service company. Implements multi-number SMS threads, WebSocket live updates via Socket.IO, dial pad interface, audio alerts, JWT role auth, PostgreSQL storage, and Twilio telephony integration.
+              </p>
+            </div>
+            <div>
+              <ul class="chip-list" style="margin-block-end:0.85rem;">
+                <li class="chip">React + Express</li>
+                <li class="chip">Twilio API</li>
+                <li class="chip">Socket.IO</li>
+                <li class="chip">PostgreSQL</li>
+              </ul>
+              <div class="project-links">
+                <a href="experience.html#telecom-work" class="btn btn-secondary btn-sm">Role Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 08 -->
+          <article id="project-upay" class="tilt-card project-card" data-category="competition">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-num">08 // FINTECH HACKATHON</span>
+                <span class="badge badge--pending">Hackathon Build</span>
+              </div>
+              <h2 class="project-title">Upay AI Financial Intelligence Platform</h2>
+              <p class="project-desc">
+                Mobile fintech &amp; admin dashboard pairing three offline-trained ML models with deterministic risk guards for fraud screening, explainable credit-readiness scoring, and automated bilingual Voice AI dispute resolution.
+              </p>
+            </div>
+            <div>
+              <ul class="chip-list" style="margin-block-end:0.85rem;">
+                <li class="chip">Offline ML Models</li>
+                <li class="chip">Credit Risk XAI</li>
+                <li class="chip">Docker &amp; FastAPI</li>
+                <li class="chip">Bilingual Voice AI</li>
+              </ul>
+              <div class="project-links">
+                <a href="contact.html" class="btn btn-secondary btn-sm">Request Demo →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 09 -->
+          <article id="project-automation" class="tilt-card project-card" data-category="automation">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-num">09 // AUTOMATION &amp; EXTENSIONS</span>
+                <span class="badge badge--live">Active Tooling</span>
+              </div>
+              <h2 class="project-title">Facebook Automation &amp; Browser Utility Suite</h2>
+              <p class="project-desc">
+                Built practical marketing and operations automation tools including <strong>Reel Upload Tool Pro</strong> for scheduled Facebook Reel publishing, custom Chrome extensions (Manifest V3), automated API purchasing integrations, and proxy/DNS management web dashboards.
+              </p>
+            </div>
+            <div>
+              <ul class="chip-list" style="margin-block-end:0.85rem;">
+                <li class="chip">FB Reel Automation</li>
+                <li class="chip">Chrome Extensions</li>
+                <li class="chip">API Integrations</li>
+                <li class="chip">Python &amp; Node.js</li>
+              </ul>
+              <div class="project-links">
+                <a href="experience.html#adsterra-work" class="btn btn-secondary btn-sm">Publishing Context →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10 -->
+          <article id="project-github" class="tilt-card project-card" data-category="web">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-num">10 // OPEN SOURCE WEB APPS</span>
+                <span class="badge badge--live">GitHub Public</span>
+              </div>
+              <h2 class="project-title">Intelligent Route Platform &amp; SubGuard AI</h2>
+              <p class="project-desc">
+                Public GitHub web engineering builds: <strong>Intelligent Route Platform</strong> (multi-objective adaptive route optimization) and <strong>SubGuard AI</strong> (AI-powered subscription intelligence dashboard detecting subscription leakage and zombie recurring charges).
+              </p>
+            </div>
+            <div>
+              <ul class="chip-list" style="margin-block-end:0.85rem;">
+                <li class="chip">Web Dashboards</li>
+                <li class="chip">Optimization Logic</li>
+                <li class="chip">Analytics UI</li>
+                <li class="chip">Open Source</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/ASHIK311/intelligent-route-platform" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Route Repo ↗</a>
+                <a href="https://github.com/ASHIK311/subguard-ai" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">SubGuard Repo ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comprehensive Project Matrix Table -->
+    <section class="section" aria-labelledby="matrix-heading">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Structured Comparison</p>
+            <h2 id="matrix-heading" class="section-title">Master Project Summary Table</h2>
+          </div>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="projects-table-caption" class="table-wrapper" data-reveal>
+          <table id="projects-matrix" class="data-table">
+            <caption id="projects-table-caption">Complete Index of Competitions, Research, Client Websites &amp; Automation Tools</caption>
+            <thead>
+              <tr>
+                <th scope="col">Project</th>
+                <th scope="col">Category</th>
+                <th scope="col">Core Stack</th>
+                <th scope="col">Role</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">AgriSense Fusion</th>
+                <td>NASA Space Apps 2026</td>
+                <td>React, Three.js, Express, Sentinel-2 ML, NASA POWER</td>
+                <td>Team Lead &amp; Architect</td>
+                <td><span class="badge badge--cert">Certificate Earned</span></td>
+              </tr>
+              <tr>
+                <th scope="row">LandGuard</th>
+                <td>Land Tech Competition</td>
+                <td>FastAPI, OCR, Bangla Voice AI, QR Verification</td>
+                <td>Lead Developer</td>
+                <td><span class="badge badge--pending">Pending</span></td>
+              </tr>
+              <tr>
+                <th scope="row">SME Finance Copilot</th>
+                <td>Finova China Competition</td>
+                <td>Python, SQLite WAL, EN/BN/ZH Voice AI, DSCR</td>
+                <td>Full-Stack Builder</td>
+                <td><span class="badge badge--pending">Pending</span></td>
+              </tr>
+              <tr>
+                <th scope="row">ShasthoSetu AI</th>
+                <td>Cloud &amp; AI Builders</td>
+                <td>Cloud APIs, Offline RAG, Voice AI, MCP</td>
+                <td>System Engineer</td>
+                <td><span class="badge badge--pending">Pending</span></td>
+              </tr>
+              <tr>
+                <th scope="row">NanoPath-Evid</th>
+                <td>Medical AI Research</td>
+                <td>PyTorch, UNI WSI, Evidential DL, TCGA/CPTAC</td>
+                <td>Researcher</td>
+                <td><span class="badge badge--pending">Paper Pending</span></td>
+              </tr>
+              <tr>
+                <th scope="row">DINOv2-GAT Skin CDSS</th>
+                <td>DIU FYDP</td>
+                <td>PyTorch, DINOv2, GAT, GraphCAM, FastAPI, cPanel</td>
+                <td>Primary Author</td>
+                <td><span class="badge badge--live">Deployed</span></td>
+              </tr>
+              <tr>
+                <th scope="row">BulkProSMS &amp; Wholesale</th>
+                <td>Telecom Client Web</td>
+                <td>React, Express, Socket.IO, PostgreSQL, Twilio</td>
+                <td>Web Developer</td>
+                <td><span class="badge badge--live">Production</span></td>
+              </tr>
+              <tr>
+                <th scope="row">FB Automation Suite</th>
+                <td>Marketing &amp; Ops Tools</td>
+                <td>Chrome Extensions, Python, Node.js, Automation APIs</td>
+                <td>Solo Developer</td>
+                <td><span class="badge badge--live">Active</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong style="font-family: var(--font-display);">Nakib Md Ashik</strong>
+        <p class="muted" style="font-size: 0.84rem;">B.Sc. in CSE · Daffodil International University · ID: 0242310005101236</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://github.com/ASHIK311" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+        <li><a href="https://www.linkedin.com/in/nakib-md-ashik-b73982210/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <dialog id="cmd-dialog" class="cmd-dialog" aria-label="Quick Site Navigation">
+    <div class="cmd-head">
+      <label for="cmd-search-input" class="visually-hidden">Search pages</label>
+      <input id="cmd-search-input" type="text" placeholder="Jump to page or CV..." autocomplete="off">
+      <button type="button" class="icon-pill-btn" data-close-cmd aria-label="Close command palette">Esc</button>
+    </div>
+    <ul id="cmd-list" class="cmd-list">
+      <li><a href="index.html"><span>Home — Particle Portrait &amp; Overview</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="about.html"><span>About — DIU CSE, HSC 4.91, Skills &amp; Scouts</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="projects.html"><span>Projects — 10 Verified Systems</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="experience.html"><span>Experience — Adsterra, BulkProSMS &amp; Startup</span><span class="cmd-meta">PAGE</span></a></li>
+      <li><a href="cv.html"><span>Curriculum Vitae — Two-Column Executive CV</span><span class="cmd-meta">CV</span></a></li>
+      <li><a href="contact.html"><span>Contact — Interactive Inquiry Form</span><span class="cmd-meta">FORM</span></a></li>
+      <li><a href="https://github.com/ASHIK311" target="_blank" rel="noopener noreferrer"><span>GitHub — github.com/ASHIK311</span><span class="cmd-meta">EXT ↗</span></a></li>
+      <li><a href="https://www.linkedin.com/in/nakib-md-ashik-b73982210/" target="_blank" rel="noopener noreferrer"><span>LinkedIn — Nakib Md Ashik</span><span class="cmd-meta">EXT ↗</span></a></li>
+    </ul>
+  </dialog>
+
+  <script src="assets/js/projects.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
