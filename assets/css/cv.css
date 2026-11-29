@@ -407,6 +407,8 @@
     color: #141b2d !important;
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
+    margin: 0 !important;
+    padding: 0 !important;
   }
 
   .no-print,
@@ -427,25 +429,117 @@
 
   .wrap {
     inline-size: 100% !important;
+    max-inline-size: none !important;
     margin: 0 !important;
+    padding: 0 !important;
   }
 
   .cv-sheet {
-    max-inline-size: none;
-    min-block-size: 297mm;
-    border: 0;
-    border-radius: 0;
-    box-shadow: none;
-    grid-template-columns: 30% 70%;
+    max-inline-size: none !important;
+    width: 210mm !important;
+    height: 297mm !important;
+    min-block-size: 297mm !important;
+    max-block-size: 297mm !important;
+    overflow: hidden !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    grid-template-columns: 30% 70% !important;
+    line-height: 1.32 !important;
   }
 
   .cv-sidebar {
-    padding: 12mm 7mm 10mm;
-    gap: 0.85rem;
+    padding: 7.5mm 6mm 7mm !important;
+    gap: 0.56rem !important;
   }
 
+  .cv-arch-frame {
+    inline-size: 104px !important;
+    block-size: 126px !important;
+  }
+
+  .cv-side-block {
+    gap: 0.24rem !important;
+    break-inside: avoid !important;
+  }
+
+  .cv-side-heading {
+    font-size: 0.64rem !important;
+    padding-block-end: 0.18rem !important;
+    margin-block-end: 0.12rem !important;
+  }
+
+  .cv-contact-item { margin-block-end: 0.1rem !important; }
+  .cv-contact-label { font-size: 0.54rem !important; }
+  .cv-contact-val { font-size: 0.67rem !important; }
+
+  .cv-skill-pills { gap: 0.22rem !important; }
+  .cv-skill-pills li {
+    padding: 0.13rem 0.42rem !important;
+    font-size: 0.59rem !important;
+  }
+
+  .cv-side-list {
+    font-size: 0.65rem !important;
+    gap: 0.16rem !important;
+    line-height: 1.3 !important;
+  }
+
+  .cv-ref-box {
+    padding: 0.45rem 0.56rem !important;
+    font-size: 0.64rem !important;
+    line-height: 1.32 !important;
+  }
+  .cv-ref-box strong { font-size: 0.69rem !important; }
+
   .cv-main {
-    padding: 12mm 9mm 10mm;
-    gap: 0.82rem;
+    padding: 7.5mm 7.5mm 6.5mm !important;
+    gap: 0.52rem !important;
+  }
+
+  .cv-eyebrow { font-size: 0.6rem !important; }
+  .cv-name { font-size: 1.62rem !important; margin-block-start: 0.08rem !important; }
+  .cv-subtitle { font-size: 0.78rem !important; margin-block-start: 0.12rem !important; }
+  .cv-summary { font-size: 0.71rem !important; margin-block-start: 0.25rem !important; line-height: 1.38 !important; }
+
+  .cv-main-section { gap: 0.34rem !important; }
+  .cv-main-heading {
+    font-size: 0.66rem !important;
+    padding-block-end: 0.16rem !important;
+  }
+
+  .cv-edu-list { gap: 0.28rem !important; }
+  .cv-edu-card { padding: 0.36rem 0.6rem !important; border-radius: 7px !important; }
+  .cv-edu-title { font-size: 0.74rem !important; }
+  .cv-edu-sub { font-size: 0.66rem !important; }
+  .cv-edu-badge { font-size: 0.62rem !important; padding: 0.14rem 0.48rem !important; }
+
+  .cv-main-bullets {
+    font-size: 0.69rem !important;
+    gap: 0.2rem !important;
+    line-height: 1.35 !important;
+  }
+
+  .cv-proj-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.32rem !important;
+  }
+  .cv-proj-card {
+    padding: 0.34rem 0.5rem !important;
+    border-radius: 7px !important;
+  }
+  .cv-proj-name { font-size: 0.71rem !important; }
+  .cv-proj-cat { font-size: 0.56rem !important; }
+  .cv-inline-tag { font-size: 0.56rem !important; padding: 0.02rem 0.28rem !important; }
+  .cv-proj-desc { font-size: 0.635rem !important; line-height: 1.28 !important; }
+
+  .cv-lang-table { font-size: 0.68rem !important; }
+  .cv-lang-table th, .cv-lang-table td { padding: 0.22rem 0.48rem !important; }
+
+  .cv-meta-box {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.16rem 0.75rem !important;
+    padding: 0.38rem 0.6rem !important;
+    font-size: 0.67rem !important;
   }
 }
